@@ -3,236 +3,344 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Anyeki Walter - Electrical engineering student, researcher, and innovator focused on biomedical systems, sustainable energy, microgrids, and applied machine learning.">
-  <title>Anyeki Walter | Electrical Engineering Portfolio</title>
+  <title>Anyeki Walter | Electrical Engineer &amp; Researcher</title>
+  <meta name="description" content="Anyeki Walter is a final-year Electrical Engineering student at Makerere University researching power system protection, second-life EV batteries for microgrids, and applied machine learning.">
+  <meta name="author" content="Anyeki Walter">
+  <meta name="theme-color" content="#0b1f2a">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Anyeki Walter | Electrical Engineer &amp; Researcher">
+  <meta property="og:description" content="Power systems, energy storage and applied machine learning. Final-year Electrical Engineering, Makerere University.">
+  <meta property="og:image" content="assets/hero-engineering.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b6b6f'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='800' font-size='26' fill='white'%3EAW%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="site-header" id="top">
-    <a class="brand" href="#top" aria-label="Anyeki Walter home">
-      <span class="brand-mark">AW</span>
-      <span>Anyeki Walter</span>
-    </a>
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Anyeki Walter, back to top">
+        <span class="brand-mark" aria-hidden="true">AW</span>
+        <span class="brand-name">Anyeki Walter</span>
+      </a>
 
-    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
 
-    <nav class="site-nav" aria-label="Primary navigation">
-      <a href="#work">Work</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
+  <main id="main">
+    <!-- Hero -->
     <section class="hero">
-      <div class="hero-content">
-        <p class="eyebrow">Electrical Engineering Student | Researcher | Innovator</p>
-        <h1>Human-centred engineering for smarter health and energy systems.</h1>
-        <p class="hero-copy">
-          I am a third-year Electrical Engineering student at Makerere University, working across biomedical systems,
-          sustainable energy technologies, system modelling, data analysis, and applied machine learning.
-        </p>
-        <div class="hero-actions">
-          <a class="button primary" href="mailto:anyekiwalter17@gmail.com">Email me</a>
-          <a class="button secondary" href="https://linkedin.com/in/anyeki-walter" target="_blank" rel="noopener">LinkedIn</a>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="status-pill"><span class="dot" aria-hidden="true"></span>Open to master's research opportunities</p>
+          <h1>Engineering reliable, <span class="accent">sustainable</span> power systems.</h1>
+          <p class="hero-copy">
+            I'm a final-year Electrical Engineering student at Makerere University. My work spans power system
+            protection, second-life EV batteries for microgrids, and machine learning for energy systems.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="mailto:anyekiwalter17@gmail.com">Get in touch</a>
+            <a class="button ghost" href="#research">View my research</a>
+          </div>
+          <ul class="social-links" aria-label="Profiles">
+            <li><a href="https://linkedin.com/in/anyeki-walter" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/anyekiwalter" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="mailto:anyekiwalter17@gmail.com">Email</a></li>
+          </ul>
+        </div>
+
+        <figure class="hero-visual">
+          <img src="assets/hero-engineering.png" alt="Engineering workbench with a microgrid diagram, a battery pack and test instruments" width="1774" height="887">
+          <figcaption class="hero-badge">
+            <span>Current focus</span>
+            <strong>Distance protection with solar PV on the UETCL grid</strong>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="container">
+        <dl class="stats" aria-label="At a glance">
+          <div><dt>CGPA</dt><dd>4.38<small>/5.0</small></dd></div>
+          <div><dt>Research</dt><dd>Marconi Lab<small>since 2024</small></dd></div>
+          <div><dt>Conference paper</dt><dd>NCC 2026</dd></div>
+          <div><dt>Based in</dt><dd>Kampala<small>Uganda</small></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container about-grid reveal">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>Research discipline, grounded in field experience.</h2>
+        </div>
+        <div class="about-copy">
+          <p class="lead">
+            I combine power and energy engineering with a growing machine learning toolkit. I care about solutions that
+            make energy systems more resilient, efficient and accessible, and about technology that improves people's lives.
+          </p>
+          <p>
+            My coursework covers power electronics, electrical drives, embedded systems and industrial controls. Alongside it,
+            I have worked in industrial maintenance, supported renewable energy projects at the Ministry of Energy and Mineral
+            Development, and done research at Marconi Lab. Next, I plan to pursue a master's degree.
+          </p>
         </div>
       </div>
-      <div class="hero-panel" aria-label="Portfolio focus areas">
+    </section>
+
+    <!-- Research & projects -->
+    <section class="section section-alt" id="research">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Research &amp; Projects</p>
+          <h2>Selected technical work.</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card featured reveal">
+            <div class="card-top">
+              <span class="tag">Final-year project</span>
+              <span class="tag subtle">2026 – 2027</span>
+            </div>
+            <h3>Distance Protection for the UETCL Transmission Network with Solar PV</h3>
+            <p>
+              Designing and evaluating a distance protection scheme for the Kabulasoke–Mutundwe segment of Uganda's
+              transmission network, and studying how solar PV integration affects relay performance.
+            </p>
+            <ul class="chips" aria-label="Tools and topics">
+              <li>DIgSILENT PowerFactory</li><li>Power system protection</li><li>Solar PV</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="card-top">
+              <span class="tag">Research · NCC 2026</span>
+            </div>
+            <h3>Second-Life EV Batteries in Microgrids</h3>
+            <p>
+              Machine learning estimation of state of health and remaining useful life for repurposed EV and HEV batteries,
+              integrated into a microgrid simulation. Uses NASA PCoE battery data.
+            </p>
+            <ul class="chips" aria-label="Tools and topics">
+              <li>Python</li><li>XGBoost</li><li>LSTM / GRU</li><li>Random Forest</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="card-top">
+              <span class="tag">Volunteer · Otic Foundation</span>
+            </div>
+            <h3>AI Research Agent</h3>
+            <p>
+              Designed and built an AI-based system that supports academic research workflows and automates data summarisation.
+            </p>
+            <ul class="chips" aria-label="Tools and topics">
+              <li>Artificial intelligence</li><li>Research automation</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="card-top">
+              <span class="tag">Collaborative project</span>
+            </div>
+            <h3>Language Learning Model</h3>
+            <p>
+              Contributed to NLP-based educational tools aimed at improving language acquisition outcomes.
+            </p>
+            <ul class="chips" aria-label="Tools and topics">
+              <li>NLP</li><li>Education technology</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="publications reveal">
+          <h3>Publications</h3>
+          <ol class="pub-list">
+            <li>
+              <span class="pub-venue">NCC 2026</span>
+              <p class="pub-title">A Machine Learning-Based SOH and RUL Estimation of Repurposed EV and HEV Batteries for Microgrid Energy Storage</p>
+              <p class="pub-meta">Accepted, National Conference on Communications (NCC 2026), Makerere University</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="interests reveal">
+          <h3>Research interests</h3>
+          <ul class="chips large">
+            <li>Power system protection</li>
+            <li>Renewable energy integration</li>
+            <li>Microgrids &amp; energy storage</li>
+            <li>Battery management systems</li>
+            <li>EV battery repurposing</li>
+            <li>Applied machine learning</li>
+            <li>Biomedical devices</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container split reveal">
+        <div class="section-heading sticky">
+          <p class="eyebrow">Experience</p>
+          <h2>Where I've been building.</h2>
+        </div>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <p class="date">May 2024 – Present</p>
+            <h3>Undergraduate Research Assistant</h3>
+            <p class="meta">Marconi Lab, Makerere University</p>
+            <p>Contributing to engineering research projects in system modelling and applied data analysis.</p>
+          </li>
+          <li class="timeline-item">
+            <p class="date">Jun 2025 – Aug 2025</p>
+            <h3>Intern</h3>
+            <p class="meta">Ministry of Energy and Mineral Development, Kampala</p>
+            <p>Supported renewable energy integration projects under the Sustainable Energy and Entrepreneurship initiative, including technical documentation and field assessments.</p>
+          </li>
+          <li class="timeline-item">
+            <p class="date">Nov 2022 – Aug 2023</p>
+            <h3>Electrical Assistant</h3>
+            <p class="meta">Reddy's Pharmaceutical Ltd, Kampala</p>
+            <p>Assisted with maintenance, fault diagnosis and electrical troubleshooting in an industrial pharmaceutical manufacturing plant.</p>
+          </li>
+          <li class="timeline-item">
+            <p class="date">2022</p>
+            <h3>Electrical Trainee</h3>
+            <p class="meta">Amuka Electrical Ltd, Lira City</p>
+            <p>Took part in installation work and electrical system maintenance under qualified supervision.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>Tools I work with.</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3>Power &amp; Electrical</h3>
+            <ul class="chips"><li>Power system protection</li><li>DIgSILENT PowerFactory</li><li>Power electronics</li><li>Electrical drives</li><li>Industrial controls</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Programming</h3>
+            <ul class="chips"><li>Python</li><li>C</li><li>MATLAB</li><li>Git</li><li>Embedded systems</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Data &amp; Machine Learning</h3>
+            <ul class="chips"><li>Data analysis</li><li>Scikit-learn</li><li>XGBoost</li><li>LSTM / GRU</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Design &amp; Communication</h3>
+            <ul class="chips"><li>AutoCAD</li><li>LaTeX</li><li>Technical writing</li><li>Research writing</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & credentials -->
+    <section class="section" id="education">
+      <div class="container split reveal">
+        <div class="section-heading sticky">
+          <p class="eyebrow">Education</p>
+          <h2>Academic foundation.</h2>
+        </div>
         <div>
-          <span>Current focus</span>
-          <strong>Second-life EV batteries for microgrid systems</strong>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <p class="date">2023 – Present</p>
+              <h3>B.Sc. Electrical Engineering</h3>
+              <p class="meta">Makerere University, Kampala</p>
+              <p>CGPA 4.38 / 5.0. Final year.</p>
+            </li>
+            <li class="timeline-item">
+              <p class="date">2020 – 2022</p>
+              <h3>Uganda Advanced Certificate of Education</h3>
+              <p class="meta">Uganda Martyrs SS Namugongo</p>
+              <p>Physics, Chemistry, Mathematics and ICT.</p>
+            </li>
+            <li class="timeline-item">
+              <p class="date">2016 – 2019</p>
+              <h3>Uganda Certificate of Education</h3>
+              <p class="meta">Uganda Martyrs SS Namugongo</p>
+            </li>
+          </ol>
+
+          <div class="credentials-grid">
+            <article class="cred-card">
+              <h3>Certifications</h3>
+              <ul>
+                <li>Data Analysis with Python, freeCodeCamp</li>
+                <li>Freshman Challenge participant, Biomedical Engineering Students Association (2023)</li>
+              </ul>
+            </article>
+            <article class="cred-card">
+              <h3>Leadership &amp; Affiliations</h3>
+              <ul>
+                <li>Member, Biomedical Engineering Students Association, Makerere University</li>
+                <li>Volunteer, Otic Foundation (AI research &amp; educational technology)</li>
+                <li>Participant, Sustainable Energy &amp; Entrepreneurship initiatives, Makerere University</li>
+              </ul>
+            </article>
+            <article class="cred-card">
+              <h3>Languages</h3>
+              <ul>
+                <li>English, fluent (C2)</li>
+                <li>Luganda, fluent</li>
+              </ul>
+            </article>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="container contact-inner reveal">
         <div>
-          <span>Based in</span>
-          <strong>Kampala, Uganda</strong>
+          <p class="eyebrow">Contact</p>
+          <h2>Let's build practical engineering solutions together.</h2>
+          <p class="contact-copy">I'm happy to talk about research, graduate study, internships and collaborations.</p>
         </div>
-      </div>
-    </section>
-
-    <section class="section intro-section" aria-label="Professional summary">
-      <div class="section-heading">
-        <p class="eyebrow">Profile</p>
-        <h2>Engineering research with practical field experience.</h2>
-      </div>
-      <p class="lead">
-        My work combines research discipline, technical documentation, industrial electrical experience, and a growing
-        machine learning toolkit. I am especially interested in solutions that improve healthcare delivery and make
-        energy systems more resilient, efficient, and accessible.
-      </p>
-    </section>
-
-    <section class="section split-section" id="work">
-      <div class="section-heading sticky-heading">
-        <p class="eyebrow">Experience</p>
-        <h2>Where I have been building.</h2>
-      </div>
-      <div class="timeline">
-        <article class="timeline-item">
-          <p class="date">May 2024 - Present</p>
-          <h3>Undergraduate Research Assistant</h3>
-          <p class="meta">Marconi Lab, Makerere University</p>
-          <p>Contributing to engineering research projects involving system modelling and applied data analysis.</p>
-        </article>
-        <article class="timeline-item">
-          <p class="date">June 2025 - Aug 2025</p>
-          <h3>Intern</h3>
-          <p class="meta">Ministry of Energy and Mineral Development, Kampala</p>
-          <p>Supported renewable energy integration projects, technical documentation, and field assessments under a sustainable energy initiative.</p>
-        </article>
-        <article class="timeline-item">
-          <p class="date">Nov 2022 - Aug 2023</p>
-          <h3>Electrical Assistant</h3>
-          <p class="meta">Reddy's Pharmaceutical Ltd, Kampala</p>
-          <p>Assisted maintenance, fault diagnosis, and electrical troubleshooting in an industrial pharmaceutical manufacturing environment.</p>
-        </article>
-        <article class="timeline-item">
-          <p class="date">2022</p>
-          <h3>Electrical Trainee</h3>
-          <p class="meta">Amuka Electrical Ltd, Lira City</p>
-          <p>Participated in installation work and basic electrical system maintenance under qualified supervision.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" id="projects">
-      <div class="section-heading">
-        <p class="eyebrow">Projects</p>
-        <h2>Selected technical work.</h2>
-      </div>
-      <div class="project-grid">
-        <article class="project-card featured">
-          <p class="tag">Ongoing Research | Makerere University</p>
-          <h3>Repurposed EV Batteries in Microgrid Systems</h3>
-          <p>Developing a physics-informed model for lithium-ion battery degradation in second-life applications and integrating machine learning for Remaining Useful Life prediction.</p>
-        </article>
-        <article class="project-card">
-          <p class="tag">Volunteer Research | Otic Foundation</p>
-          <h3>AI Research Agent</h3>
-          <p>Designed and developed an AI-based system to support academic research workflows and automated data summarisation.</p>
-        </article>
-        <article class="project-card">
-          <p class="tag">Collaborative Academic Project</p>
-          <h3>Language Learning Model</h3>
-          <p>Contributed to NLP-based educational support tools aimed at improving language acquisition outcomes.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section focus-band" aria-label="Research interests">
-      <div class="section-heading">
-        <p class="eyebrow">Research Interests</p>
-        <h2>Problems I keep coming back to.</h2>
-      </div>
-      <div class="focus-list">
-        <span>Biomedical device design</span>
-        <span>Medical technology</span>
-        <span>Sustainable energy systems</span>
-        <span>Microgrids</span>
-        <span>Battery management systems</span>
-        <span>EV battery repurposing</span>
-        <span>Applied machine learning</span>
-      </div>
-    </section>
-
-    <section class="section skills-section" id="skills">
-      <div class="section-heading">
-        <p class="eyebrow">Capabilities</p>
-        <h2>Technical skills and tools.</h2>
-      </div>
-      <div class="skills-grid">
-        <div class="skill-group">
-          <h3>Programming</h3>
-          <p>Python, C, Git</p>
-        </div>
-        <div class="skill-group">
-          <h3>Engineering Tools</h3>
-          <p>MATLAB, AutoCAD</p>
-        </div>
-        <div class="skill-group">
-          <h3>Data & ML</h3>
-          <p>Data analysis, exploratory data analysis, machine learning, Scikit-learn</p>
-        </div>
-        <div class="skill-group">
-          <h3>Communication</h3>
-          <p>Technical documentation, research writing, multidisciplinary collaboration</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section split-section education-section">
-      <div class="section-heading sticky-heading">
-        <p class="eyebrow">Education</p>
-        <h2>Academic foundation.</h2>
-      </div>
-      <div class="timeline compact">
-        <article class="timeline-item">
-          <p class="date">2023 - Present</p>
-          <h3>B.Sc. Electrical Engineering</h3>
-          <p class="meta">Makerere University, Kampala</p>
-        </article>
-        <article class="timeline-item">
-          <p class="date">2020 - 2022</p>
-          <h3>Uganda Advanced Certificate of Education</h3>
-          <p class="meta">Uganda Martyrs SS Namugongo</p>
-          <p>Physics, Chemistry, Mathematics, and ICT.</p>
-        </article>
-        <article class="timeline-item">
-          <p class="date">2016 - 2019</p>
-          <h3>Uganda Certificate of Education</h3>
-          <p class="meta">Uganda Martyrs SS Namugongo</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section credentials-section">
-      <div class="section-heading">
-        <p class="eyebrow">Credentials</p>
-        <h2>Certifications, affiliations, and languages.</h2>
-      </div>
-      <div class="credentials-grid">
-        <article>
-          <h3>Certifications & Achievements</h3>
-          <p>Data Analysis with Python - FreeCodeCamp</p>
-          <p>Freshman Challenge Participant - Biomedical Engineering Students Association, Makerere University</p>
-        </article>
-        <article>
-          <h3>Affiliations</h3>
-          <p>Member - Makerere University Biomedical Engineering Students Association</p>
-          <p>Volunteer - Otic Foundation, AI Research & Educational Technology</p>
-          <p>Active participant - Sustainable Energy & Entrepreneurship Initiatives</p>
-        </article>
-        <article>
-          <h3>Languages</h3>
-          <p>English - Fluent professional and academic proficiency</p>
-          <p>Luganda - Fluent native regional language</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div>
-        <p class="eyebrow">Contact</p>
-        <h2>Let us build practical engineering solutions.</h2>
-      </div>
-      <div class="contact-actions">
-        <a class="button primary" href="mailto:anyekiwalter17@gmail.com">anyekiwalter17@gmail.com</a>
-        <a class="button secondary" href="tel:+256762879208">+256 762 879 208</a>
-        <a class="button secondary" href="https://linkedin.com/in/anyeki-walter" target="_blank" rel="noopener">linkedin.com/in/anyeki-walter</a>
+        <ul class="contact-list">
+          <li><span>Email</span><a href="mailto:anyekiwalter17@gmail.com">anyekiwalter17@gmail.com</a></li>
+          <li><span>Phone</span><a href="tel:+256762879208">+256 762 879 208</a></li>
+          <li><span>LinkedIn</span><a href="https://linkedin.com/in/anyeki-walter" target="_blank" rel="noopener">linkedin.com/in/anyeki-walter</a></li>
+          <li><span>GitHub</span><a href="https://github.com/anyekiwalter" target="_blank" rel="noopener">github.com/anyekiwalter</a></li>
+        </ul>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>© <span id="year"></span> Anyeki Walter. Built for GitHub Pages.</p>
-    <a href="#top">Back to top</a>
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Anyeki Walter</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
   </footer>
 
   <script src="script.js"></script>

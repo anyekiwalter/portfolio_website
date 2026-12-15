@@ -1,14 +1,24 @@
-# Anyeki Walter Portfolio
+# Anyeki Walter, Portfolio
 
-A static personal portfolio website built from resume content for GitHub Pages.
+Personal portfolio of Anyeki Walter, Electrical Engineering student at Makerere University.
+A static site (HTML, CSS and a little JavaScript) with no build step.
+
+## Structure
+
+- `index.html` – page content and sections
+- `styles.css` – layout and theme (light and dark mode follow the visitor's system setting)
+- `script.js` – mobile menu, active section highlight, scroll reveal
+- `assets/` – images
+
+## Preview locally
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000.
 
 ## Deployment
 
-This site is ready to publish from the repository root with GitHub Pages:
-
-1. Push this folder to a GitHub repository.
-2. In the repository, open **Settings > Pages**.
-3. Choose **Deploy from a branch**.
-4. Select the `main` branch and `/(root)` folder.
-
-GitHub Pages will use `index.html` as the entry file.
+Pushing to `main` runs `.github/workflows/pages.yml`, which publishes the site with GitHub Pages
+(Settings > Pages > Source: GitHub Actions).
